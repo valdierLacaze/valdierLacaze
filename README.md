@@ -6,8 +6,8 @@
 </div>
 
 <div align="left">
-  <p>☕ Me dedicando a me tornar um desenvolvedor Java!</p>
-  <p>🔍 Estudando para Backend e procurando minha primeira oportunidade em tecnologia.</p>
+  <p>☕ Me dedicando a me tornar um desenvolvedor Java e Analista de Dados 📊!</p>
+  <p>🔍 Estudando para Backend e Análise de dados e procurando minha primeira oportunidade em tecnologia.</p>
 </div>
 
 <div>
